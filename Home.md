@@ -1,6 +1,8 @@
 Welcome to the asp.net_MVC_Angular
 
-This is a MVC  .net frame work 4.6 project. The angular app is stored under _**wwwapp/ng-app**_ folder in root. Please configure your settings (look for _wwwwapp_ in the contents below) if you choose to place your app in a different folder.  For .net core projects you can place you ng-app in the wwwroot folder. After creating the a new ASP.net MVC Solution in dev studio, 
+This is a MVC  .net frame work 4.6 project. The angular app is stored under _**wwwapp/ng-app**_ folder in root. Please configure your settings (look for _wwwwapp_ in the contents below) if you choose to place your app in a different folder.  For .net core projects you can place ng-app directly in the wwwroot folder and remove all references to wwwwapp. 
+
+After creating the a new ASP.net MVC Solution in dev studio, 
 
 1. Add **_typings.json_** to project root folder
 
